@@ -1,0 +1,14 @@
+{
+  "theme": {
+    "bg": "#f7f5ef",
+    "card": "#ffffff",
+    "text": "#1f2937",
+    "muted": "#6b7280",
+    "primary": "#4b2e05",
+    "secondary": "#d9c4a3",
+    "border": "rgba(0,0,0,.10)",
+    "ring": "rgba(75,46,5,.25)",
+    "radius": "14px",
+    "font": "ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, \"Apple Color Emoji\", \"Segoe UI Emoji\""
+  }
+}
